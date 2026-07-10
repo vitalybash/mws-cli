@@ -16,13 +16,13 @@
 
 `linux`
 ```bash
-git clone <repository-url>
+git clone https://github.com/vitalybash/mws-cli.git
 cd mws
 go build -o mws .
 ```
 `Windows`
 ```PowerShell
-git clone <repository-url>
+git clone https://github.com/vitalybash/mws-cli.git
 cd mws-cli
 go build -o mws.exe .
 ```
