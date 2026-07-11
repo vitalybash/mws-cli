@@ -17,7 +17,7 @@
 `linux`
 ```bash
 git clone https://github.com/vitalybash/mws-cli.git
-cd mws
+cd mws-cli
 go build -o mws .
 ```
 `Windows`
