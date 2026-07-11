@@ -8,6 +8,9 @@ import (
 
 func main() {
 	args := os.Args[1:]
+	if len(args) == 0 {
+		log.Fatal("Вы ввели неправильную команду.\nДля справки введите 'mws help'")
+	}
 	if args[0] == "help" {
 		profile.PrintHelp()
 		os.Exit(0)
